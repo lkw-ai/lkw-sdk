@@ -271,7 +271,7 @@ edge cases. Pin to a minor (e.g. `^0.3.0`) for stability and read the
 
 | SDK | LKW backend (api.lkw.digital) |
 | :---: | :--- |
-| 0.3.x | ≥ 1.2.0 (billing + StateService + audit-fixed ARCOM workflows) |
+| 0.3.x | ≥ 1.2.0 (billing + StateService) |
 | 0.2.x | ≥ 1.1.0 |
 | 0.1.x | ≥ 1.0.0 |
 
